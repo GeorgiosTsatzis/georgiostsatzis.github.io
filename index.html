@@ -631,8 +631,19 @@ footer {
     }
 
     .site-header::before {
-        background-size: 100% auto;
-        background-position: center 45px;
+    background-image:
+        linear-gradient(
+            to bottom,
+            #0A1220 0%,
+            transparent 18%,
+            transparent 60%,
+            #0A1220 82%
+        ),
+        url('microphone.jpeg');
+
+    background-size: 100% 100%, 100% auto;
+    background-position: center, center 45px;
+    background-repeat: no-repeat;
     }
 
     .hero-banner {
