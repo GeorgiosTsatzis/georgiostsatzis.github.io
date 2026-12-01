@@ -574,6 +574,68 @@ footer {
 
 }
 
+    /* INTEGRATED HERO SECTION */
+
+.site-header {
+    position: relative;
+    isolation: isolate;
+    background: var(--background);
+}
+
+.site-header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background-image:
+        linear-gradient(
+            to bottom,
+            #0A1220 0%,
+            transparent 18%,
+            transparent 55%,
+            rgba(10, 18, 32, 0.65) 80%,
+            #0A1220 100%
+        ),
+        url('microphone.jpeg');
+
+    background-size: 100% auto;
+    background-position: center 60px;
+    background-repeat: no-repeat;
+}
+
+.hero-banner {
+    background: none;
+    aspect-ratio: auto;
+    min-height: 380px;
+    max-height: none;
+}
+
+.features {
+    width: min(1120px, 90%);
+    margin: auto;
+    padding: 22px 0 28px;
+    background: transparent;
+}
+
+@media (max-width: 600px) {
+
+    .site-header::before {
+        background-size: auto 88%;
+        background-position: right 35px;
+    }
+
+    .hero-banner {
+        min-height: 64vw;
+        aspect-ratio: auto;
+    }
+
+    .features {
+        padding: 18px 0 25px;
+    }
+
+}
+    
 </style>
 </head>
 
@@ -611,10 +673,6 @@ footer {
         </div>
 
     </div>
-
-</header>
-
-<main class="container">
 
 <!-- FEATURE ICONS -->
 
@@ -675,6 +733,10 @@ footer {
     </div>
 
 </div>
+    
+    </header>
+
+<main class="container">
 
 <!-- PROFESSIONAL PROFILE -->
 
