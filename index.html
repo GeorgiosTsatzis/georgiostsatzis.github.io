@@ -621,43 +621,37 @@ footer {
 @media (max-width: 600px) {
 
     .site-header {
-    background: linear-gradient(
-        to bottom,
-        #0A1220 0%,
-        #060A11 55%,
-        #060A11 84%,
-        #0A1220 100%
-     );
+        background: #0A1220;
     }
 
     .site-header::before {
-    background-image:
-        linear-gradient(
-            to bottom,
-            #0A1220 0%,
-            transparent 18%,
-            transparent 60%,
-            #05080D 78%,
-            #05080D 90%,
-            #0A1220 100%
-        ),
-        url('microphone.jpeg');
+        background-image:
+            linear-gradient(
+                to bottom,
+                #0A1220 0%,
+                transparent 12%,
+                transparent 85%,
+                #0A1220 100%
+            ),
+            url('microphone.mobile.png');
 
-    background-size: 100% 100%, 100% auto;
-    background-position: center, center 65px;
-    background-repeat: no-repeat;
+        background-size: 100% 100%, 100% auto;
+        background-position: center, center 45px;
+        background-repeat: no-repeat;
     }
 
     .hero-banner {
-        min-height: 64vw;
+        min-height: 72vw;
         aspect-ratio: auto;
     }
 
     .features {
         padding: 18px 0 25px;
+        background: transparent;
     }
 
 }
+
     
 </style>
 </head>
