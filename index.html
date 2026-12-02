@@ -113,16 +113,9 @@ footer { padding: 25px 0; color: var(--muted); font-size: 13px; }
     /* Desktop hero */
 @media (min-width: 851px) {
     .site-header::before {
-    background-image:
-        linear-gradient(to bottom,
-            #0A1220 0%,
-            transparent 15%,
-            transparent 75%,
-            #0A1220 100%),
-        url("microphone.jpeg");
-
-    background-size: 100% 100%, 100% auto;
-    background-position: center, center center;
+    background-image: url("microphone.desktop.jpeg");
+    background-size: contain;
+    background-position: center center;
     background-repeat: no-repeat;
     }
 
