@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -48,7 +47,6 @@ section { padding: 40px 0; }
 .hero-banner h1 { font-size: clamp(42px, 5.2vw, 74px); font-weight: 800; line-height: 1.08; letter-spacing: -1.8px; color: #DCE3EB; margin-bottom: 18px; }
 .hero-banner h1 span { display: block; }
 .subtitle { font-family: "Manrope", sans-serif; font-size: clamp(19px, 2.2vw, 29px); font-weight: 500; color: #C0D0E0; line-height: 1.45; max-width: 440px; }
-.features { display: none; }
 
 /* Professional profile */
 .introduction { padding: 32px 0 24px; }
@@ -61,38 +59,21 @@ section { padding: 40px 0; }
     font-family: "Manrope", sans-serif;
     font-size: 20px;
     font-weight: 700;
-    margin: 48px 0 24px;
+    margin: 0 0 28px;
 }
 .demo-intro svg { width: 22px; height: 22px; flex: 0 0 22px; color: #91B6D8; }
 .introduction h2 { margin-bottom: 15px; }
 .intro { max-width: 900px; font-size: 15px; line-height: 1.8; }
 .voice-samples {
     background: #111B29;
-    border: 1px solid #2B3B4D;
+    border: 1px solid var(--border);
     border-radius: 12px;
     padding: 24px;
     margin-top: 40px;
 }
 
-.voice-samples .demo-intro {
-    margin: 0 0 28px;
-}
-
-.voice-samples .demo-grid {
-    padding-left: 0;
-}
-
-@media (max-width: 600px) {
-    .voice-samples {
-        padding: 22px 18px;
-    }
-
-    .voice-samples .demo-card audio {
-        width: 80%;
-    }
-}
 /* Voice profile and demos */
-.demo-grid { padding-left: 32px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
+.demo-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
 .demo-card { min-width: 0; }
 .demo-card h3 { font-size: 16px; font-weight: 600; color: var(--muted); }
 .demo-language { font-size: inherit; font-weight: 400; color: var(--muted); }
@@ -121,6 +102,7 @@ audio { display: block; width: 100%; height: 36px; color-scheme: dark; }
 .buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
 .contact .buttons { justify-content: center; }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 11px 22px; border-radius: 7px; font-size: 14px; font-weight: 600; transition: background .2s, border-color .2s; }
+.button svg { width: 17px; height: 17px; flex: 0 0 17px; }
 .button-primary { background: #3A638C; color: white; }
 .button-primary:hover { background: #4778A5; }
 
@@ -158,7 +140,8 @@ footer { padding: 25px 0; color: var(--muted); font-size: 13px; }
     .demo-grid { grid-template-columns: 1fr; gap: 42px; }
     .demo-card h3 { font-size: 15px; }
     .experience { padding-top: 64px; }
-    .demo-card audio { width: 60%; margin-top: 12px; }
+    .voice-samples { padding: 22px 18px; }
+    .demo-card audio { width: 80%; margin-top: 12px; }
     .demo-card audio::-webkit-media-controls-panel { background-color: #192635; }
     .buttons { gap: 10px; margin-top: 20px; }
     .button { font-size: 13px; padding: 10px 17px; }
@@ -196,74 +179,10 @@ footer { padding: 25px 0; color: var(--muted); font-size: 13px; }
                   Greek Voice-over<br>
                   Speech Recording
                 </div>
-
             </div>
-
         </div>
-
     </div>
-
-<!-- FEATURE ICONS -->
-
-<div class="features">
-
-    <div class="feature">
-
-        <svg viewBox="0 0 24 24" fill="none"
-             stroke="currentColor" stroke-width="1.5"
-             stroke-linecap="round" stroke-linejoin="round"
-             aria-hidden="true">
-            <path d="M3 5h12M9 3v2M5 5c0 6 4 9 8 11M13 5c0 6-4 9-9 12"/>
-            <path d="m13 21 5-12 5 12M15 17h6"/>
-        </svg>
-
-        Native Greek
-
-    </div>
-
-    <div class="feature">
-
-        <svg viewBox="0 0 24 24" fill="none"
-             stroke="currentColor" stroke-width="1.5"
-             stroke-linecap="round" stroke-linejoin="round"
-             aria-hidden="true">
-            <rect x="9" y="2" width="6" height="13" rx="3"/>
-            <path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M8 22h8"/>
-        </svg>
-
-        Studio Recording
-
-    </div>
-
-    <div class="feature">
-
-        <svg viewBox="0 0 24 24" fill="none"
-             stroke="currentColor" stroke-width="1.5"
-             stroke-linecap="round" aria-hidden="true">
-            <path d="M3 10v4M7 6v12M12 2v20M17 6v12M21 10v4"/>
-        </svg>
-
-        AI Speech Data
-
-    </div>
-
-    <div class="feature">
-
-        <svg viewBox="0 0 24 24" fill="none"
-             stroke="currentColor" stroke-width="1.5"
-             aria-hidden="true">
-            <circle cx="12" cy="12" r="10"/>
-            <ellipse cx="12" cy="12" rx="4" ry="10"/>
-            <path d="M2 12h20"/>
-        </svg>
-
-        Remote Projects
-
-    </div>
-
-</div>
-    
-    </header>
+</header>
 
 <main class="container">
 
@@ -286,84 +205,74 @@ footer { padding: 25px 0; color: var(--muted); font-size: 13px; }
         and Greek-accented English.
     </p>
     <div class="voice-samples">
-    <p class="demo-intro">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M3 14v-3a9 9 0 0 1 18 0v3"/>
-            <rect x="3" y="12" width="5" height="8" rx="2"/>
-            <rect x="16" y="12" width="5" height="8" rx="2"/>
-        </svg>
-        <span>Voice Samples</span>
-    </p>
+        <p class="demo-intro">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 14v-3a9 9 0 0 1 18 0v3"/>
+                <rect x="3" y="12" width="5" height="8" rx="2"/>
+                <rect x="16" y="12" width="5" height="8" rx="2"/>
+            </svg>
+            <span>Voice Samples</span>
+        </p>
 
-    <div class="demo-grid">
+        <div class="demo-grid">
 
-        <article class="demo-card">
+            <article class="demo-card">
 
-            <h3>AI Training Speech <span class="demo-language">· Greek</span></h3>
+                <h3>AI Training Speech <span class="demo-language">· Greek</span></h3>
 
-            <audio controls controlsList="nodownload noplaybackrate" preload="none" aria-label="AI Training Speech">
-                <source src="audio/ai-training.mp3" type="audio/mpeg">
-            </audio>
+                <audio controls controlsList="nodownload noplaybackrate" preload="none" aria-label="AI Training Speech">
+                    <source src="audio/ai-training.mp3" type="audio/mpeg">
+                </audio>
+            </article>
 
-        </article>
+            <article class="demo-card">
 
-        <article class="demo-card">
+                <h3>Storytelling <span class="demo-language">· Greek</span></h3>
 
-            <h3>Storytelling <span class="demo-language">· Greek</span></h3>
+                <audio controls controlsList="nodownload noplaybackrate" preload="none" aria-label="Storytelling">
+                    <source src="audio/storytelling.mp3" type="audio/mpeg">
+                </audio>
+            </article>
 
-            <audio controls controlsList="nodownload noplaybackrate" preload="none" aria-label="Storytelling">
-                <source src="audio/storytelling.mp3" type="audio/mpeg">
-            </audio>
+            <article class="demo-card">
 
-        </article>
+                <h3>Educational Narration <span class="demo-language">· Greek</span></h3>
 
-        <article class="demo-card">
+                <audio controls controlsList="nodownload noplaybackrate" preload="none" aria-label="Educational Narration">
+                    <source src="audio/educational.mp3" type="audio/mpeg">
+                </audio>
+            </article>
 
-            <h3>Educational Narration <span class="demo-language">· Greek</span></h3>
+            <article class="demo-card">
 
-            <audio controls controlsList="nodownload noplaybackrate" preload="none" aria-label="Educational Narration">
-                <source src="audio/educational.mp3" type="audio/mpeg">
-            </audio>
+                <h3>Conversational Speech <span class="demo-language">· Greek</span></h3>
 
-        </article>
+                <audio controls controlsList="nodownload noplaybackrate" preload="none" aria-label="Conversational Speech">
+                    <source src="audio/conversational.mp3" type="audio/mpeg">
+                </audio>
+            </article>
 
-        <article class="demo-card">
+            <article class="demo-card">
 
-            <h3>Conversational Speech <span class="demo-language">· Greek</span></h3>
+                <h3>Expressive Speech <span class="demo-language">· Greek</span></h3>
 
-            <audio controls controlsList="nodownload noplaybackrate" preload="none" aria-label="Conversational Speech">
-                <source src="audio/conversational.mp3" type="audio/mpeg">
-            </audio>
+                <audio controls controlsList="nodownload noplaybackrate" preload="none" aria-label="Expressive Speech">
+                    <source src="audio/expressive.mp3" type="audio/mpeg">
+                </audio>
+            </article>
 
-        </article>
+            <article class="demo-card">
 
-        <article class="demo-card">
+                <h3>Greek-accented English</h3>
 
-            <h3>Expressive Speech <span class="demo-language">· Greek</span></h3>
-
-            <audio controls controlsList="nodownload noplaybackrate" preload="none" aria-label="Expressive Speech">
-                <source src="audio/expressive.mp3" type="audio/mpeg">
-            </audio>
-
-        </article>
-
-        <article class="demo-card">
-
-            <h3>Greek-accented English</h3>
-
-            <audio controls controlsList="nodownload noplaybackrate" preload="none" aria-label="Greek-accented English">
-                <source src="audio/english.mp3" type="audio/mpeg">
-            </audio>
-
-        </article>
-
+                <audio controls controlsList="nodownload noplaybackrate" preload="none" aria-label="Greek-accented English">
+                    <source src="audio/english.mp3" type="audio/mpeg">
+                </audio>
+            </article>
         </div>
-
-</div>
+    </div>
 
 </section>
-
-<!-- RECORDING EXPERIENCE & STUDIO -->
 
 <!-- RECORDING EXPERIENCE & STUDIO -->
 
@@ -383,7 +292,7 @@ footer { padding: 25px 0; color: var(--muted); font-size: 13px; }
         remote recording projects.
     </p>
 
-<p>
+    <p>
         Recordings are produced at DigiAx Studio in Crete, Greece, in a dedicated indoor recording environment. Recording and delivery settings can be adapted to individual project requirements.
     </p>
 
@@ -393,7 +302,6 @@ footer { padding: 25px 0; color: var(--muted); font-size: 13px; }
         <p><strong>Audio formats:</strong> WAV / MP3</p>
         <p><strong>Location:</strong> Crete, Greece</p>
     </div>
-
 </section>
 
 <!-- CONTACT -->
@@ -411,13 +319,16 @@ footer { padding: 25px 0; color: var(--muted); font-size: 13px; }
 
         <a class="button button-primary"
            href="mailto:your-email@example.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                 stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"
+                 aria-hidden="true">
+                <rect x="3" y="5" width="18" height="14" rx="2"/>
+                <path d="m3 7 9 6 9-6"/>
+            </svg>
             Send an email
         </a>
-
     </div>
-
 </section>
-
 </main>
 
 <!-- FOOTER -->
@@ -425,38 +336,20 @@ footer { padding: 25px 0; color: var(--muted); font-size: 13px; }
 <footer>
 
     <div class="container footer-content">
-
         <span>&copy; 2026 Georgios Tsatzis</span>
-
     </div>
-
 </footer>
 
 <script>
-
-// Play only one demo at a time
-
+// Play only one demo at a time.
 const players = document.querySelectorAll('audio');
-
 players.forEach(player => {
-
     player.addEventListener('play', () => {
-
         players.forEach(other => {
-
-            if (other !== player) {
-
-                other.pause();
-
-            }
-
+            if (other !== player) other.pause();
         });
-
     });
-
 });
-
 </script>
-
 </body>
 </html>
