@@ -206,6 +206,28 @@ footer { padding: 25px 0; color: var(--muted); font-size: 13px; }
         padding-top: 65px;
     }
     }
+
+    .hero-buttons {
+    display: flex;
+    gap: 14px;
+    margin-top: 30px;
+}
+
+.button-outline {
+    background: transparent;
+    border: 1px solid #4F769A;
+    color: #C0D0E0;
+}
+
+.button-outline:hover {
+    background: rgba(79,118,154,.15);
+}
+
+@media (max-width: 600px) {
+    .hero-buttons {
+        display: none;
+    }
+}
 </style>
 </head>
 
@@ -238,6 +260,15 @@ footer { padding: 25px 0; color: var(--muted); font-size: 13px; }
     Greek Voice-over &amp;<br>
     Speech Recording
                 </div>
+
+            <div class="hero-buttons">
+    <a href="#demos" class="button button-primary">
+        Listen to voice samples
+    </a>
+    <a href="#contact" class="button button-outline">
+        Get in touch
+    </a>
+            </div>
             </div>
         </div>
     </div>
