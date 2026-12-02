@@ -971,6 +971,15 @@ h2 {
         width: 60%;
     }
         }
+        .demo-card audio::-webkit-media-controls-play-button,
+.demo-card audio::-webkit-media-controls-timeline,
+.demo-card audio::-webkit-media-controls-mute-button,
+.demo-card audio::-webkit-media-controls-current-time-display,
+.demo-card audio::-webkit-media-controls-time-remaining-display,
+.demo-card audio::-webkit-media-controls-overflow-button {
+    filter: brightness(0.82) sepia(0.25)
+            saturate(1.4) hue-rotate(165deg);
+}
 </style>
 </head>
 
@@ -1108,7 +1117,7 @@ h2 {
 
             <div class="waveform" aria-hidden="true"></div>
 
-            <audio controls preload="none" aria-label="AI Training Speech">
+            <audio controls controlsList="nodownload noplaybackrate" preload="none" aria-label="AI Training Speech">
                 <source src="audio/ai-training.mp3" type="audio/mpeg">
             </audio>
 
@@ -1122,7 +1131,7 @@ h2 {
 
             <div class="waveform" aria-hidden="true"></div>
 
-            <audio controls preload="none" aria-label="Storytelling">
+            <audio controls controlsList="nodownload noplaybackrate" preload="none" aria-label="Storytelling">
                 <source src="audio/storytelling.mp3" type="audio/mpeg">
             </audio>
 
@@ -1136,7 +1145,7 @@ h2 {
 
             <div class="waveform" aria-hidden="true"></div>
 
-            <audio controls preload="none" aria-label="Educational Narration">
+            <audio controls controlsList="nodownload noplaybackrate" preload="none" aria-label="Educational Narration">
                 <source src="audio/educational.mp3" type="audio/mpeg">
             </audio>
 
@@ -1150,7 +1159,7 @@ h2 {
 
             <div class="waveform" aria-hidden="true"></div>
 
-            <audio controls preload="none" aria-label="Conversational Speech">
+            <audio controls controlsList="nodownload noplaybackrate" preload="none" aria-label="Conversational Speech">
                 <source src="audio/conversational.mp3" type="audio/mpeg">
             </audio>
 
@@ -1164,7 +1173,7 @@ h2 {
 
             <div class="waveform" aria-hidden="true"></div>
 
-            <audio controls preload="none" aria-label="Expressive Speech">
+            <audio controls controlsList="nodownload noplaybackrate" preload="none" aria-label="Expressive Speech">
                 <source src="audio/expressive.mp3" type="audio/mpeg">
             </audio>
 
@@ -1178,7 +1187,7 @@ h2 {
 
             <div class="waveform" aria-hidden="true"></div>
 
-            <audio controls preload="none" aria-label="Greek-accented English">
+            <audio controls controlsList="nodownload noplaybackrate" preload="none" aria-label="Greek-accented English">
                 <source src="audio/english.mp3" type="audio/mpeg">
             </audio>
 
