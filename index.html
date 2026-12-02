@@ -680,6 +680,39 @@ h2 {
     .demo-card audio { margin-top: 12px; }
     .profile-section h2 { margin-bottom: 24px; }
 }
+    .voice-details {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.voice-detail strong {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #C0D0E0;
+    margin-bottom: 3px;
+}
+
+.voice-detail p,
+.experience p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #A3B8CE;
+}
+
+.experience {
+    border-top: none;
+}
+
+@media (max-width: 600px) {
+    .voice-detail p,
+    .experience p,
+    .intro {
+        font-size: 14px;
+        line-height: 1.75;
+    }
+}
 </style>
 </head>
 
@@ -875,19 +908,32 @@ h2 {
 
 <!-- VOICE PROFILE -->
 
-<section id="profile" class="profile-section">
-
+<section class="profile-section">
     <h2>Voice Profile</h2>
 
-    <dl class="voice-details">
-        <div><dt>Voice type:</dt> <dd>Middle-aged male</dd></div>
-        <div><dt>Voice characteristics:</dt> <dd>Calm, natural, confident and engaging.</dd></div>
-        <div><dt>Delivery:</dt> <dd>Natural storytelling, balanced pacing and clear articulation.</dd></div>
-        <div><dt>Greek:</dt> <dd>Native speaker, Standard Modern Greek.</dd></div>
-        <div><dt>Cretan:</dt> <dd>Native regional dialect.</dd></div>
-        <div><dt>English:</dt> <dd>Natural, intelligible speech with a distinct Greek accent.</dd></div>
-    </dl>
+    <div class="voice-details">
 
+        <div class="voice-detail">
+            <strong>Voice type:</strong>
+            <p>Middle-aged male</p>
+        </div>
+
+        <div class="voice-detail">
+            <strong>Voice characteristics:</strong>
+            <p>Calm, natural, confident and engaging.</p>
+        </div>
+
+        <div class="voice-detail">
+            <strong>Delivery:</strong>
+            <p>Natural storytelling, balanced pacing and clear articulation.</p>
+        </div>
+
+        <div class="voice-detail">
+            <strong>Languages &amp; accents:</strong>
+            <p>Native Greek, Cretan dialect, Greek-accented English.</p>
+        </div>
+
+    </div>
 </section>
 
 <!-- RECORDING EXPERIENCE -->
