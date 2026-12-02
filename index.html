@@ -780,6 +780,27 @@ h2 {
     .hero-banner::after {
     display: none;
     }
+    @media (max-width: 600px) {
+    .introduction {
+        position: relative;
+    }
+
+    .introduction::before {
+        content: "";
+        position: absolute;
+        top: -40px;
+        left: calc(50% - 50vw);
+        width: 100vw;
+        height: 85px;
+        background: linear-gradient(
+            to bottom,
+            transparent 0%,
+            #080D17 40%,
+            #0A1220 100%
+        );
+        pointer-events: none;
+    }
+    }
 </style>
 </head>
 
