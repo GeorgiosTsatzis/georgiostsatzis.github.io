@@ -66,7 +66,31 @@ section { padding: 40px 0; }
 .demo-intro svg { width: 22px; height: 22px; flex: 0 0 22px; color: #91B6D8; }
 .introduction h2 { margin-bottom: 15px; }
 .intro { max-width: 900px; font-size: 15px; line-height: 1.8; }
+.voice-samples {
+    background: #111B29;
+    border: 1px solid #2B3B4D;
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 40px;
+}
 
+.voice-samples .demo-intro {
+    margin: 0 0 28px;
+}
+
+.voice-samples .demo-grid {
+    padding-left: 0;
+}
+
+@media (max-width: 600px) {
+    .voice-samples {
+        padding: 22px 18px;
+    }
+
+    .voice-samples .demo-card audio {
+        width: 80%;
+    }
+}
 /* Voice profile and demos */
 .demo-grid { padding-left: 32px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; }
 .demo-card { min-width: 0; }
@@ -261,6 +285,7 @@ footer { padding: 25px 0; color: var(--muted); font-size: 13px; }
         Available in Standard Modern Greek, Cretan dialect
         and Greek-accented English.
     </p>
+    <div class="voice-samples">
     <p class="demo-intro">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M3 14v-3a9 9 0 0 1 18 0v3"/>
@@ -332,9 +357,13 @@ footer { padding: 25px 0; color: var(--muted); font-size: 13px; }
 
         </article>
 
-    </div>
+        </div>
+
+</div>
 
 </section>
+
+<!-- RECORDING EXPERIENCE & STUDIO -->
 
 <!-- RECORDING EXPERIENCE & STUDIO -->
 
