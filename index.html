@@ -785,20 +785,27 @@ h2 {
         position: relative;
     }
 
-    .introduction::before {
-        content: "";
-        position: absolute;
-        top: -40px;
-        left: calc(50% - 50vw);
-        width: 100vw;
-        height: 85px;
-        background: linear-gradient(
-            to bottom,
-            transparent 0%,
-            #080D17 40%,
-            #0A1220 100%
-        );
-        pointer-events: none;
+    @media (max-width: 600px) {
+
+    .site-header::before {
+        bottom: -44px;
+
+        background-image:
+            linear-gradient(
+                to bottom,
+                #0A1220 0%,
+                #0A1220 14%,
+                transparent 32%,
+                transparent 60%,
+                #03060D 78%,
+                #080D17 88%,
+                #0A1220 100%
+            ),
+            url('microphone.mobile.png');
+    }
+
+    .site-header {
+        background: #03060D;
     }
     }
 </style>
