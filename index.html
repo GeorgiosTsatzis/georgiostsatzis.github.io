@@ -259,6 +259,38 @@ footer { padding: 25px 0; color: var(--muted); font-size: 13px; }
         text-wrap: balance;
     }
     }
+
+    @media (min-width: 601px) {
+
+    .voice-samples {
+        margin-top: 100px;
+        padding: 32px;
+    }
+
+    .demo-intro {
+        font-size: 24px;
+        margin-bottom: 36px;
+    }
+
+    .demo-grid {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 42px 28px;
+    }
+
+    .demo-card {
+        flex: 0 0 calc((100% - 56px) / 3);
+    }
+
+    .demo-card audio::-webkit-media-controls-panel {
+        background-color: #192635;
+    }
+
+    .experience {
+        padding-top: 100px;
+    }
+    }
 </style>
 </head>
 
