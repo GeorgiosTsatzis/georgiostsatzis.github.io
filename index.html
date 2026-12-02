@@ -718,6 +718,54 @@ footer {
     .feature {
     color: #A6A6A6;
     }
+
+    /* HERO REFINEMENT */
+
+.features {
+    display: none;
+}
+
+.hero-banner h1,
+h2 {
+    color: #DCE3EB;
+}
+
+@media (max-width: 600px) {
+
+    .site-header {
+        background: var(--background);
+    }
+
+    .site-header::before {
+        background-image:
+            linear-gradient(
+                to bottom,
+                #0A1220 0%,
+                #0A1220 15%,
+                transparent 25%,
+                transparent 78%,
+                #0A1220 100%
+            ),
+            url('microphone.mobile.png');
+
+        background-size: 100% 100%, 100% auto;
+        background-position: center, center 35px;
+    }
+
+    .hero-banner {
+        min-height: 84vw;
+    }
+
+    .hero-banner::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        left: 6%;
+        width: 88%;
+        height: 1px;
+        background: rgba(145, 182, 216, 0.15);
+    }
+}
 </style>
 </head>
 
