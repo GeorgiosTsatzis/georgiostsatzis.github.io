@@ -383,6 +383,29 @@ footer { padding: 25px 0; color: var(--muted); font-size: 13px; }
         background-color: #36536F;
     }
         }
+
+        /* Desktop content alignment */
+@media (min-width: 851px) {
+
+    .introduction > h2,
+    .introduction > .intro,
+    .experience {
+        width: 100%;
+        max-width: 800px;
+        margin-left: auto;
+        margin-right: auto;
+        text-align: left;
+    }
+
+    .introduction > .intro,
+    .experience p {
+        text-wrap: wrap;
+    }
+
+    .experience p {
+        max-width: 100%;
+    }
+}
 </style>
 </head>
 
