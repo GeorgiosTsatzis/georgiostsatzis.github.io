@@ -110,7 +110,7 @@ audio { display: block; width: 100%; height: 36px; color-scheme: dark; }
 footer { padding: 25px 0; color: var(--muted); font-size: 13px; }
 .footer-content { display: flex; justify-content: flex-start; text-align: left; gap: 15px; }
 
-    /* Desktop hero */
+/* Desktop hero */
 @media (min-width: 851px) {
     .site-header::before {
     background-image: url("microphone.desktop.jpeg");
@@ -147,10 +147,61 @@ footer { padding: 25px 0; color: var(--muted); font-size: 13px; }
         display: none;
     }
 }
+
 /* Tablet */
 @media (max-width: 850px) {
     .demo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .hero-banner h1 { font-size: clamp(36px, 6vw, 54px); }
+}
+
+/* Hero buttons */
+.hero-buttons { display: flex; gap: 14px; margin-top: 30px; }
+.button-outline { background: transparent; border: 1px solid #4F769A; color: #C0D0E0; }
+.button-outline:hover { background: rgba(79,118,154,.15); }
+
+/* Tablet and desktop content */
+@media (min-width: 601px) {
+    .site-header::after {
+        content: "";
+        position: absolute;
+        inset: auto 0 0;
+        height: 140px;
+        background: linear-gradient(to bottom, transparent, #0A1220);
+        pointer-events: none;
+        z-index: -1;
+    }
+    .introduction { padding-top: 65px; }
+    .introduction > h2 { font-size: 34px; text-align: center; margin-bottom: 26px; }
+    .introduction .intro { max-width: 800px; margin: 0 auto 24px; font-size: 18px; line-height: 1.8; text-align: left; text-wrap: normal; }
+    .voice-samples { max-width: 800px; margin: 90px auto 0; padding: 48px 50px; }
+    .demo-intro { justify-content: center; font-size: 34px; font-weight: 800; color: #DCE3EB; margin-bottom: 48px; }
+    .demo-intro svg { width: 28px; height: 28px; flex: 0 0 28px; }
+    .demo-grid { display: flex; flex-direction: column; flex-wrap: wrap; justify-content: center; align-items: center; gap: 44px; }
+    .demo-card { flex: 0 0 calc((100% - 56px) / 3); width: 100%; max-width: 600px; text-align: left; }
+    .demo-card h3 { font-size: 17px; font-weight: 600; color: #DCE3EB; }
+    .demo-language { color: #8197AD; font-weight: 400; }
+    .demo-card audio { width: 100%; height: 42px; margin: 10px auto 0; }
+    .demo-card audio::-webkit-media-controls-panel { background-color: #36536F; }
+    .experience { padding-top: 100px; }
+}
+
+/* Desktop content alignment */
+@media (min-width: 851px) {
+    .introduction > h2, .introduction > .intro, .experience {
+        width: 100%; max-width: 800px; margin-left: auto; margin-right: auto; text-align: left;
+    }
+    .introduction > .intro, .experience p { text-wrap: wrap; }
+    .experience p { max-width: 100%; }
+}
+
+/* Large desktop screens */
+@media (min-width: 1600px) {
+    .site-header::before { background-size: cover; background-position: center center; }
+    .hero-banner { min-height: clamp(620px, 36vw, 780px); }
+    .hero-banner h1 { font-size: clamp(68px, 3.8vw, 82px); }
+    .subtitle { font-size: clamp(26px, 1.5vw, 30px); }
+    .hero-buttons .button { font-size: 16px; padding: 13px 25px; }
+    .hero-buttons { margin-top: 34px; }
 }
 
 /* Mobile */
@@ -183,229 +234,9 @@ footer { padding: 25px 0; color: var(--muted); font-size: 13px; }
     .buttons { gap: 10px; margin-top: 20px; }
     .button { font-size: 13px; padding: 10px 17px; }
     .footer-content { flex-direction: column; gap: 5px; }
+    .hero-buttons { display: none; }
 }
 
-    @media (min-width: 601px) {
-    .site-header::after {
-        content: "";
-        position: absolute;
-        left: 0;
-        right: 0;
-        bottom: 0;
-        height: 140px;
-        background: linear-gradient(
-            to bottom,
-            transparent 0%,
-            #0A1220 100%
-        );
-        pointer-events: none;
-        z-index: -1;
-    }
-
-    .introduction {
-        padding-top: 65px;
-    }
-    }
-
-    .hero-buttons {
-    display: flex;
-    gap: 14px;
-    margin-top: 30px;
-}
-
-.button-outline {
-    background: transparent;
-    border: 1px solid #4F769A;
-    color: #C0D0E0;
-}
-
-.button-outline:hover {
-    background: rgba(79,118,154,.15);
-}
-
-@media (max-width: 600px) {
-    .hero-buttons {
-        display: none;
-    }
-}
-
-    @media (min-width: 601px) {
-    .introduction > h2 {
-        font-size: 34px;
-        text-align: center;
-        margin-bottom: 26px;
-    }
-
-    .introduction > .intro {
-        font-size: 17px;
-        line-height: 1.85;
-        max-width: 850px;
-        text-align: center;
-        margin: 0 auto 20px;
-    }
-
-    .voice-samples {
-        margin-top: 65px;
-    }
-    }
-    @media (min-width: 601px) {
-    .hero-content .buttons {
-        margin-top: 40px;
-    }
-    }
-
-    @media (min-width: 601px) {
-    .introduction > .intro {
-        text-wrap: balance;
-    }
-    }
-
-    @media (min-width: 601px) {
-
-    .voice-samples {
-        margin-top: 100px;
-        padding: 32px;
-    }
-
-    .demo-intro {
-        font-size: 24px;
-        margin-bottom: 36px;
-    }
-
-    .demo-grid {
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 42px 28px;
-    }
-
-    .demo-card {
-        flex: 0 0 calc((100% - 56px) / 3);
-    }
-
-    .demo-card audio::-webkit-media-controls-panel {
-        background-color: #192635;
-    }
-
-    .experience {
-        padding-top: 100px;
-    }
-    }
-
-    @media (min-width: 601px) {
-    @media (min-width: 601px) {
-    .introduction .intro {
-        max-width: 800px;
-        margin: 0 auto 24px;
-        font-size: 18px;
-        line-height: 1.8;
-        text-align: left;
-        text-wrap: normal;
-    }
-
-    @media (min-width: 601px) {
-    .voice-samples {
-        max-width: 800px;
-        margin: 90px auto 0;
-        padding: 40px 50px;
-    }
-
-    .demo-intro {
-        justify-content: center;
-        font-size: 26px;
-        margin-bottom: 40px;
-    }
-
-    .demo-grid {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 32px;
-    }
-
-    .demo-card {
-        width: 100%;
-        max-width: 600px;
-        text-align: center;
-    }
-
-    .demo-card h3 {
-        font-size: 17px;
-    }
-
-    .demo-card audio {
-        width: 100%;
-        height: 42px;
-        margin: 14px auto 0;
-    }
-        @media (min-width: 601px) {
-    .voice-samples {
-        padding: 48px 50px;
-    }
-
-    .demo-intro {
-        font-size: 34px;
-        font-weight: 800;
-        color: #DCE3EB;
-        margin-bottom: 48px;
-    }
-
-    .demo-intro svg {
-        width: 28px;
-        height: 28px;
-        flex: 0 0 28px;
-    }
-
-    .demo-grid {
-        gap: 44px;
-    }
-
-    .demo-card {
-        text-align: left;
-    }
-
-    .demo-card h3 {
-        font-size: 17px;
-        font-weight: 600;
-        color: #DCE3EB;
-    }
-
-    .demo-language {
-        color: #8197AD;
-        font-weight: 400;
-    }
-
-    .demo-card audio {
-        margin-top: 10px;
-    }
-
-    .demo-card audio::-webkit-media-controls-panel {
-        background-color: #36536F;
-    }
-        }
-
-        /* Desktop content alignment */
-@media (min-width: 851px) {
-
-    .introduction > h2,
-    .introduction > .intro,
-    .experience {
-        width: 100%;
-        max-width: 800px;
-        margin-left: auto;
-        margin-right: auto;
-        text-align: left;
-    }
-
-    .introduction > .intro,
-    .experience p {
-        text-wrap: wrap;
-    }
-
-    .experience p {
-        max-width: 100%;
-    }
-}
 </style>
 </head>
 
