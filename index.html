@@ -237,6 +237,23 @@ footer { padding: 25px 0; color: var(--muted); font-size: 13px; }
     .hero-buttons { display: none; }
 }
 
+    #copy-email {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+.contact .email-address {
+    margin-top: 18px;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+@media (max-width: 600px) {
+    .contact .buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+}
 </style>
 </head>
 
@@ -408,7 +425,11 @@ footer { padding: 25px 0; color: var(--muted); font-size: 13px; }
             </svg>
             Send an email
         </a>
+        <button class="button button-outline" id="copy-email">
+    Copy email address
+        </button>
     </div>
+    <p class="email-address">giorgostsatzis@gmail.com</p>
 </section>
 </main>
 
@@ -435,6 +456,20 @@ players.forEach(player => {
     <script>
 document.querySelectorAll('audio').forEach(audio => {
     audio.volume = 0.65;
+});
+    </script>
+
+    <script>
+document.getElementById('copy-email').addEventListener('click', async function () {
+    try {
+        await navigator.clipboard.writeText('giorgostsatzis@gmail.com');
+        this.textContent = 'Email copied!';
+        setTimeout(() => {
+            this.textContent = 'Copy email address';
+        }, 2500);
+    } catch {
+        this.textContent = 'Please copy the address below';
+    }
 });
     </script>
 </body>
